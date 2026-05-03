@@ -1,0 +1,152 @@
+[
+  {
+    "id": "t001",
+    "title": "Spear Phishing Campaign – Finance Dept",
+    "severity": "high",
+    "type": "phishing",
+    "status": "active",
+    "date": "2024-12-01",
+    "source": "Email Gateway",
+    "description": "Targeted phishing emails impersonating CFO sent to 34 finance employees containing malicious Excel macros. Credentials of 3 users were compromised before containment."
+  },
+  {
+    "id": "t002",
+    "title": "Ransomware Infection – File Server",
+    "severity": "high",
+    "type": "malware",
+    "status": "contained",
+    "date": "2024-11-28",
+    "source": "EDR Alert",
+    "description": "LockBit variant detected encrypting files on the primary file server. Isolated within 12 minutes. Backup restoration underway. Root cause: unpatched SMB vulnerability."
+  },
+  {
+    "id": "t003",
+    "title": "Brute Force Attack – Admin Portal",
+    "severity": "medium",
+    "type": "brute-force",
+    "status": "active",
+    "date": "2024-12-03",
+    "source": "SIEM",
+    "description": "Over 4,200 failed login attempts recorded against the admin portal from IP range 185.220.x.x over 6 hours. Account lockout policies triggered successfully."
+  },
+  {
+    "id": "t004",
+    "title": "SQL Injection Attempt – Customer API",
+    "severity": "high",
+    "type": "intrusion",
+    "status": "mitigated",
+    "date": "2024-11-30",
+    "source": "WAF",
+    "description": "Web Application Firewall detected and blocked automated SQL injection probing against /api/customers endpoint. Attacker fingerprinted using SQLMap tool signature."
+  },
+  {
+    "id": "t005",
+    "title": "Insider Threat – Bulk Data Download",
+    "severity": "high",
+    "type": "insider",
+    "status": "investigating",
+    "date": "2024-12-02",
+    "source": "DLP",
+    "description": "Former employee account (still active) downloaded 2.3 GB of customer PII data 4 days before resignation notice. Incident escalated to legal and HR."
+  },
+  {
+    "id": "t006",
+    "title": "Outdated SSL Certificate – eCommerce",
+    "severity": "medium",
+    "type": "vulnerability",
+    "status": "active",
+    "date": "2024-12-04",
+    "source": "Scanner",
+    "description": "TLS 1.0 still enabled on the eCommerce subdomain. Certificate uses SHA-1 hashing. Browsers flagging site as insecure. Remediation ticket opened."
+  },
+  {
+    "id": "t007",
+    "title": "Zero-Day Exploit – Apache Log4j",
+    "severity": "high",
+    "type": "vulnerability",
+    "status": "mitigated",
+    "date": "2024-11-15",
+    "source": "Threat Intel",
+    "description": "Log4Shell vulnerability exploited in internal logging service. Immediate patching applied. No lateral movement detected. All affected hosts scanned and patched."
+  },
+  {
+    "id": "t008",
+    "title": "DNS Tunneling Detected",
+    "severity": "medium",
+    "type": "malware",
+    "status": "investigating",
+    "date": "2024-11-25",
+    "source": "DNS Monitor",
+    "description": "Anomalous DNS query patterns detected from 3 endpoints suggesting DNS tunneling for data exfiltration. Hosts quarantined. C2 domain blacklisted."
+  },
+  {
+    "id": "t009",
+    "title": "Credential Stuffing – User Accounts",
+    "severity": "medium",
+    "type": "brute-force",
+    "status": "contained",
+    "date": "2024-12-01",
+    "source": "Auth Logs",
+    "description": "Automated attack using leaked credentials from external breach attempting logins. 14 accounts locked. MFA enforcement accelerated for all users."
+  },
+  {
+    "id": "t010",
+    "title": "Malicious USB Drop Attack",
+    "severity": "low",
+    "type": "physical",
+    "status": "contained",
+    "date": "2024-11-20",
+    "source": "Endpoint",
+    "description": "Employee plugged in unknown USB device found in parking lot. AutoRun blocked by policy. Device confiscated and analyzed — contained Rubber Ducky payload."
+  },
+  {
+    "id": "t011",
+    "title": "Social Engineering – IT Help Desk",
+    "severity": "medium",
+    "type": "phishing",
+    "status": "resolved",
+    "date": "2024-11-18",
+    "source": "Help Desk",
+    "description": "Attacker impersonated executive via phone call to reset VPN credentials. Help desk followed protocol and required email verification. Attack unsuccessful."
+  },
+  {
+    "id": "t012",
+    "title": "Open S3 Bucket – Customer Data",
+    "severity": "high",
+    "type": "misconfiguration",
+    "status": "resolved",
+    "date": "2024-11-10",
+    "source": "Cloud Scanner",
+    "description": "Public S3 bucket containing 180K customer records discovered via automated scanner. Bucket secured within 2 hours. Breach notification assessment underway."
+  },
+  {
+    "id": "t013",
+    "title": "Keylogger Found on Reception PC",
+    "severity": "high",
+    "type": "malware",
+    "status": "contained",
+    "date": "2024-11-05",
+    "source": "EDR Alert",
+    "description": "Commercial keylogger (Spyrix) found on front-desk machine. All keystrokes for 30-day period potentially captured. Passwords reset, machine reimaged."
+  },
+  {
+    "id": "t014",
+    "title": "DDoS Attack – Public Website",
+    "severity": "medium",
+    "type": "ddos",
+    "status": "mitigated",
+    "date": "2024-10-30",
+    "source": "CDN Logs",
+    "description": "Volumetric DDoS attack peaking at 42 Gbps against corporate website. Cloudflare mitigation activated. Downtime: 8 minutes. Attack traced to botnet."
+  },
+  {
+    "id": "t015",
+    "title": "Suspicious PowerShell Execution",
+    "severity": "low",
+    "type": "intrusion",
+    "status": "resolved",
+    "date": "2024-10-25",
+    "source": "EDR Alert",
+    "description": "Encoded PowerShell command detected on developer machine. Analyzed as security researcher's pen-test script. Whitelisted after verification."
+  }
+]
